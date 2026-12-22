@@ -1,0 +1,32 @@
+{
+  "projects": [
+    {
+      "name": "Contributor Onboarding",
+      "owner": "Maya Chen",
+      "status": "In progress",
+      "recentActivity": "Published the first draft of the contributor quick-start guide.",
+      "priority": "High"
+    },
+    {
+      "name": "Design System Refresh",
+      "owner": "Jordan Ellis",
+      "status": "At risk",
+      "recentActivity": "Reviewing accessible color tokens and component documentation with the team.",
+      "priority": "High"
+    },
+    {
+      "name": "Community Events Calendar",
+      "owner": "Sam Rivera",
+      "status": "On track",
+      "recentActivity": "Added the spring workshop schedule and confirmed three volunteer hosts.",
+      "priority": "Medium"
+    },
+    {
+      "name": "Documentation Search",
+      "owner": "Priya Nair",
+      "status": "Complete",
+      "recentActivity": "Search is live and the team has completed the first content quality pass.",
+      "priority": "Low"
+    }
+  ]
+}
